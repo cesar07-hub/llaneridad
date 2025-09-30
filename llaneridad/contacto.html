@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Página de contacto para comunicarte con Llaneridad." />
+  <title>Llaneridad - Contacto</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo-container">
+      <img src="logo.png" alt="Logo Llaneridad" />
+      <h1>Llaneridad</h1>
+    </div>
+    <button class="menu-toggle" onclick="toggleMenu()">☰ Menú</button>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="cultura.html">Cultura</a></li>
+        <li><a href="musica.html">Música</a></li>
+        <li><a href="tradiciones.html">Tradiciones</a></li>
+        <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="card">
+    <h2>Contáctanos</h2>
+    <p>
+      Si deseas comunicarte con nosotros, aquí tienes nuestros medios de contacto directos:
+    </p>
+
+    <ul class="contact-info">
+      <li>📞 Teléfono: <strong>+57 300 123 4567</strong></li>
+      <li>📧 Correo: <strong>contacto@llaneridad.com</strong></li>
+    </ul>
+
+    <h3>O envíanos un mensaje:</h3>
+    <!-- 🔗 Aquí cambiamos "contacto.php" por "registrar.php" -->
+    <form action="registrar.php" method="POST" class="contact-form">
+      <div class="form-grid">
+        <input type="text" name="nombre" placeholder="Tu nombre" required />
+        <input type="email" name="email" placeholder="Tu correo" required />
+      </div>
+      <textarea name="mensaje" rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+      <button type="submit" class="btn-submit">Enviar</button>
+    </form>
+  </div>
+
+  <footer>
+    <p>© 2025 Llaneridad</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
